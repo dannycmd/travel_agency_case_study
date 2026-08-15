@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_section_a_import",
+  "source_file": "SAS/Programs/Section A.sas",
+  "source_blob_sha": "c5ea861b6a422808c05f1b03a45ac4f32e9a66de",
+  "source_commit": "50e4b8fe687054db84379101931359f0ff86cf07",
+  "notes": "Section A imports loyalty.dat/Households.csv/Destinations.csv/Bookings.csv into typed, labeled raw.* datasets and builds a $dest_code value-label format from Destinations.csv. Adapted to read small inline DATALINES samples (15-30 rows each, drawn from this repo's real SAS/Data/Input files) instead of infile-from-file, since the runner uploads only script text. proc printto log-to-file and the PDF report were dropped; import/format logic is unchanged from upstream."
+}

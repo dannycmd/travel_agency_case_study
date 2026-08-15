@@ -1,0 +1,35 @@
+                           Shareholders (loyalty LEFT JOIN households, COALESCE'd loyalty_id)
+
+
+loyalty_id  account_id  customer_id  family_name  forename  investor_type
+----------  ----------  -----------  -----------  --------  -------------
+L143814          10122        88968  File-S       Moses     Individual
+L26374          116669       239725  Dommett      Sammy     Individual
+L46666          150780       514289  Syrett       Alexus    Individual
+L126949         137399      1189345  Boughey      Alina     Individual
+L101933          47698            .                         Individual
+L82035          141530            .                         Individual
+L74868           99537            .                         Individual
+L139895          66845            .                         Individual
+
+                     Bookings needing a deposit + balance invoice (booked more than 6 weeks ahead)
+
+
+family_name  booked_date  departure_date  deposit  balance
+-----------  -----------  --------------  -------  -------
+Littler      29SEP2013    26JUN2014            20       80
+Miller       28NOV2012    15MAR2013            20       80
+Sealey       16OCT2014    17APR2015            20       80
+Clancy       24DEC2013    20SEP2014            20       80
+Weller       15JAN2015    30APR2015            20       80
+Cuber        17JUN2011    31MAR2012            20       80
+Wilkins      09JUL2019    10SEP2019            20       80
+
+                         Bookings needing a single full-balance invoice (booked within 6 weeks)
+
+
+family_name  booked_date  departure_date
+-----------  -----------  --------------
+Dexter       23JUL2014    25AUG2014
+Griffiths    10NOV2014    04DEC2014
+Prettyjohn   28NOV2013    08DEC2013

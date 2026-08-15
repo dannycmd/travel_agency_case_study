@@ -1,0 +1,33 @@
+                                              All columns, default num_obs
+
+
+Destination Code  Destination Description
+----------------  -----------------------
+IN                Innsbruck
+UX                Historic Towns of Holla
+UD                Burgundy Bike & Barge
+VN                Vietnam
+RM                Rome
+TE                Tenerife
+ZM                Isle of Man
+GW                Mayrhofen
+CP                Cyprus
+UT                Austrian Lakes & Mounta
+LU                St Lucia
+KY                Killarney
+SY                Eastern Sicily
+KP                Kaprun
+GA                Gran Canaria
+
+                                              Explicit vars and num_obs=5
+
+
+Destination Code  Destination Description
+----------------  -----------------------
+IN                Innsbruck
+UX                Historic Towns of Holla
+UD                Burgundy Bike & Barge
+VN                Vietnam
+RM                Rome
+
+... 10 more observations (showing 5 of 15)

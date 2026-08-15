@@ -1,0 +1,14 @@
+                                         Frequency counts of customer interests
+
+
+Mountaineering  Water Sports  Sightseeing  Cycling  Climbing  Dance  Hiking  Skiing  Snowboarding  White Water Rafting  Scuba Diving  Yoga  Mountain Biking  Trail Walking
+--------------  ------------  -----------  -------  --------  -----  ------  ------  ------------  -------------------  ------------  ----  ---------------  -------------
+             2             2            2        0         2      2       1       0             3                    0             2     0                2              3
+
+                                    Frequency counts of customer interests by gender
+
+
+gender  Mountaineering  Water Sports  Sightseeing  Cycling  Climbing  Dance  Hiking  Skiing  Snowboarding  White Water Rafting  Scuba Diving  Yoga  Mountain Biking  Trail Walking
+------  --------------  ------------  -----------  -------  --------  -----  ------  ------  ------------  -------------------  ------------  ----  ---------------  -------------
+F                    1             0            1        0         2      1       1       0             1                    0             1     0                1              3
+M                    1             2            1        0         0      1       0       0             2                    0             1     0                1              0

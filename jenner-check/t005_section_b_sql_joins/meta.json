@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_section_b_sql_joins",
+  "source_file": "SAS/Programs/Section B.sas",
+  "source_blob_sha": "22bbd1dee3ca93c827addff3f657d0b7c5c9317c",
+  "source_commit": "50e4b8fe687054db84379101931359f0ff86cf07",
+  "notes": "Two independent Section B pieces that only need raw.loyalty/raw.households/raw.bookings: the PROC SQL LEFT JOIN + COALESCE that builds the shareholders table (loyalty_id = COALESCE(loyalty's own id, household's id)), and the 42-day deposit/balance booking split via INTCK. Adapted to seed from small inline DATALINES samples of this repo's real SAS/Data/Input/loyalty.dat, Households.csv and Bookings.csv - the loyalty/households samples were chosen so 4 of 8 loyalty_ids genuinely match loyalty_ids carried by the households sample (real relational overlap from the repo's own data), and the bookings sample deliberately includes 3 real bookings with a sub-42-day gap alongside 7 with a longer gap so both branches of the deposit/balance split fire."
+}

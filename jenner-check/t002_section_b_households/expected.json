@@ -1,0 +1,16 @@
+{
+  "_captured_at": "2026-08-15T06:35:00Z",
+  "_captured_run_id": "r_ad8a09b795574938ab76eb3f600fc452",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote households (18 rows, 17 columns).",
+    "NOTE: Wrote households_detail_1_sorted (18 rows, 18 columns).",
+    "NOTE: Wrote primary_householders (17 rows, 2 columns).",
+    "NOTE: Wrote households_detail (18 rows, 35 columns).",
+    "NOTE: PROC PRINT completed: 18 observations printed, 8 variables",
+    "NOTE: PROC PRINT completed: 18 observations printed, 16 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
