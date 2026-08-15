@@ -1,0 +1,73 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA households
+
+NOTE: Processing inline DATALINES (18 lines)
+
+NOTE: Read 18 rows from DATALINES.
+NOTE: Wrote households (18 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA households_detail_1
+
+
+NOTE: Read 18 rows from households.
+NOTE: Wrote households_detail_1 (18 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=households_detail_1
+
+NOTE: Read 18 rows from households_detail_1.
+NOTE: Wrote households_detail_1_sorted (18 rows, 18 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA households_detail_2
+
+
+NOTE: Read 18 rows from households_detail_1_sorted.
+NOTE: Wrote households_detail_2 (18 rows, 19 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=households_detail_2
+
+NOTE: Read 18 rows from households_detail_2.
+NOTE: Wrote households_detail_2_sorted (18 rows, 19 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA primary_householders
+
+
+NOTE: Read 18 rows from households_detail_2_sorted.
+NOTE: Wrote primary_householders (17 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table households_detail_3 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA households_detail_4
+
+
+NOTE: Read 18 rows from households_detail_3.
+NOTE: Wrote households_detail_4 (18 rows, 21 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA households_detail
+
+
+NOTE: Read 18 rows from households_detail_4.
+NOTE: Wrote households_detail (18 rows, 35 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Primary householders.
+NOTE: Option FOOTNOTE changed to Greeting shows how missing title/gender were inferred; primary_householder flags the eldest-female-first hierarchy winner per household.
+NOTE: PROC PRINT data=households_detail
+
+NOTE: PROC PRINT completed: 18 observations printed, 8 variables
+NOTE: Option TITLE changed to Customer interests.
+NOTE: PROC PRINT data=households_detail
+
+NOTE: PROC PRINT completed: 18 observations printed, 16 variables

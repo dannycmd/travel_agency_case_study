@@ -1,0 +1,18 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA destinations
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote destinations (15 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to All columns, default num_obs.
+NOTE: PROC PRINT data=destinations
+
+NOTE: PROC PRINT completed: 15 observations printed, 2 variables
+NOTE: Option TITLE changed to Explicit vars and num_obs=5.
+NOTE: PROC PRINT data=destinations
+
+NOTE: PROC PRINT completed: 5 observations printed, 2 variables

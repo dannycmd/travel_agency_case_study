@@ -1,0 +1,54 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA raw_loyalty
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote raw_loyalty (8 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA raw_households
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote raw_households (10 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA raw_bookings
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote raw_bookings (10 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table shareholders created.
+NOTE: PROC SQL statement used.
+NOTE: Option TITLE changed to Shareholders (loyalty LEFT JOIN households, COALESCE'd loyalty_id).
+NOTE: PROC PRINT data=shareholders
+
+NOTE: PROC PRINT completed: 8 observations printed, 6 variables
+NOTE: DATA bookings_deposit bookings_balance
+
+NOTE: Multi-output DATA step splits stream into: bookings_deposit bookings_balance
+
+NOTE: Read 10 rows from raw_bookings.
+NOTE: Wrote bookings_deposit (7 rows, 16 columns).
+NOTE: Wrote bookings_balance (3 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Bookings needing a deposit + balance invoice (booked more than 6 weeks ahead).
+NOTE: PROC PRINT data=bookings_deposit
+
+NOTE: PROC PRINT completed: 7 observations printed, 5 variables
+NOTE: Option TITLE changed to Bookings needing a single full-balance invoice (booked within 6 weeks).
+NOTE: PROC PRINT data=bookings_balance
+
+NOTE: PROC PRINT completed: 3 observations printed, 3 variables

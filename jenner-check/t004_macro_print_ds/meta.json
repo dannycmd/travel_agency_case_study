@@ -1,0 +1,11 @@
+{
+  "bundle": "t004_macro_print_ds",
+  "source_file": "SAS/Macros/print_ds.sas",
+  "source_blob_sha": "4d1a7c9173c40857bf513f713fc30e1f4becb130",
+  "source_commit": "50e4b8fe687054db84379101931359f0ff86cf07",
+  "notes": "print_ds.sas is one of this repo's three autocall macros and has no caller anywhere in the repo itself - Section B/C call it, but only once the whole pipeline has run. This bundle is a standalone caller exercising both of print_ds's calling conventions (no vars= -> print every column at the default num_obs=30; explicit vars= and num_obs= -> which also exercises SAS/Macros/check_variables_exist.sas, which print_ds calls internally to validate the requested columns exist) against a 15-row inline DATALINES sample of this repo's real SAS/Data/Input/Destinations.csv.",
+  "also_exercises": {
+    "source_file": "SAS/Macros/check_variables_exist.sas",
+    "source_blob_sha": "05dc385cf4a89a97396c4b6b27e403793409582b"
+  }
+}

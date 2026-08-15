@@ -1,0 +1,118 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Library: RAW
+Datasets: 5
+
+Directory Listing:
+
+Member Name
+--------------------
+BOOKINGS
+DESTINATIONS
+DESTINATIONS_FMT
+HOUSEHOLDS
+LOYALTY
+
+--- Dataset: BOOKINGS ---
+Observations: 20
+Variables: 12
+
+  #  Variable              Type    Len
+---  --------------------  ----  -----
+  1  booked_date            Num      8
+  2  booking_id            Char      8
+  3  brochure_code         Char      2
+  4  customer_id            Num      8
+  5  departure_date         Num      8
+  6  destination_code      Char      8
+  7  duration               Num      8
+  8  family_name           Char     30
+  9  holiday_cost           Num      8
+ 10  insurance_code         Num      8
+ 11  pax                    Num      8
+ 12  room_type             Char     20
+
+--- Dataset: DESTINATIONS ---
+Observations: 30
+Variables: 2
+
+  #  Variable              Type    Len
+---  --------------------  ----  -----
+  1  code                  Char      8
+  2  description           Char     50
+
+--- Dataset: DESTINATIONS_FMT ---
+Observations: 30
+Variables: 4
+
+  #  Variable              Type    Len
+---  --------------------  ----  -----
+  1  fmtname               Char      9
+  2  label                 Char     50
+  3  start                 Char      8
+  4  type                  Char      1
+
+--- Dataset: HOUSEHOLDS ---
+Observations: 20
+Variables: 17
+
+  #  Variable              Type    Len
+---  --------------------  ----  -----
+  1  address_1             Char     50
+  2  address_2             Char     50
+  3  address_3             Char     50
+  4  address_4             Char     50
+  5  contact_date           Num      8
+  6  contact_preference    Char      7
+  7  customer_id            Num      8
+  8  customer_startdate     Num      8
+  9  dob                    Num      8
+ 10  email1                Char     50
+ 11  family_name           Char     20
+ 12  forename              Char     20
+ 13  gender                Char      8
+ 14  interests             Char     10
+ 15  loyalty_id            Char     20
+ 16  postcode              Char     10
+ 17  title                 Char      8
+
+--- Dataset: LOYALTY ---
+Observations: 15
+Variables: 6
+
+  #  Variable              Type    Len
+---  --------------------  ----  -----
+  1  account_id             Num      6
+  2  current_value          Num      5
+  3  initial_value          Num      4
+  4  invested_date          Num      8
+  5  investor_type         Char     10
+  6  loyalty_id            Char      7
+
+-------------------------------------------------------------------------------
+
+
+Family Name  Brochure of Destination  Room Type  Booking ID  Customer ID  Number of Nights  Number of Passengers  Customer Added Insurance         Destination Code  holiday_cost  booked_date  departure_date
+-----------  -----------------------  ---------  ----------  -----------  ----------------  --------------------  ------------------------  -----------------------  ------------  -----------  --------------
+Pendell      C                        Family     331696           368184                14                     4                         0  Les Diablerets                      .    21JUL2013       27OCT2013
+Berrow       W                        Tripple    710244           963880                 3                     3                         0  Conwy                               .    07FEB2015       30APR2015
+Bottomley    I                        Double     1062948         1524431                14                     2                         0  Dublin                              .    31OCT2018       14MAY2019
+Routley      T                        Tripple    1927656         2889867                14                     3                         0  Dubrovnik                           .    10AUG2013       17OCT2013
+Plowden      B                        Double     1081429         1553873                 7                     2                         0  Kaprun                              .    16OCT2017       20APR2018
+Rainford     G                        Family     1341697         1964344                12                     5                         1  Zakopane                            .    14JAN2014       06AUG2014
+Pearson      V                        Double     1755894         2617208                 7                     2                         0  Waterways towards Venic             .    06FEB2013       04NOV2013
+Kestle       K                        Family     1930995         2894767                 7                     4                         0  Vienna                              .    28SEP2019       14JUL2020
+Renshaw      X                        Single     301571           318472                 7                     1                         0  Kerry & Cork                        .    31JAN2014       31OCT2014
+Sayer        E                        Double     1800892         2690024                14                     2                         0  Northern France                     .    19OCT2012       02AUG2013
+Gooderston   K                        Single     528325           679089                14                     1                         0  Glen Coe                            .    26JAN2015       14NOV2015
+Chugg        M                        Single     1821705         2721134                14                     1                         0  Corsica                             .    11FEB2013       19APR2013
+Morkam       Y                        Dormitory  1257504         1829652                14                     6                         0  Leisurely Danube                    .    24DEC2020       20SEP2021
+Dunstone     D                        Tripple    1295572         1894955                 7                     3                         1  Benimaurell                         .    05FEB2014       22APR2014
+Honess       O                        Tripple    1168986         1690356                14                     3                         1  Gozo                                .    17OCT2013       25JUL2014
+Gauntlett    O                        Dormitory  910585          1280522                14                     6                         1  Niagara                             .    21AUG2013       05NOV2013
+Dorey        M                        Family     1608188         2382175                12                     5                         0  Morocco - Atlas                     .    27SEP2019       16OCT2019
+Hesketh      W                        Single     1201535         1742794                 7                     1                         0  La Palma                            .    11JAN2014       25MAR2014
+Leadbeater   E                        Single     1151284         1661908                14                     1                         1  Montenegro Coast                    .    03MAR2016       23MAY2016
+Cakebread    N                        Tripple    1722973         2566912                12                     3                         0  Tegernsee                           .    04FEB2015       03AUG2015

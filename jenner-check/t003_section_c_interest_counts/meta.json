@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_section_c_interest_counts",
+  "source_file": "SAS/Programs/Section C.sas",
+  "source_blob_sha": "7ede713765aa38da24269692737f067d473d3c4c",
+  "source_commit": "50e4b8fe687054db84379101931359f0ff86cf07",
+  "notes": "Section C's interest frequency-count logic: the same 14 prxmatch-derived boolean interest columns as Section B, summed overall via PROC MEANS and broken out by gender. Adapted to seed households_detail from a 20-row inline DATALINES sample of customer_id/gender/dob/interests (drawn from this repo's real SAS/Data/Input/Households.csv) instead of chaining off Section A/B, and to use PROC MEANS CLASS+OUTPUT OUT= for the by-gender breakdown instead of upstream's ODS OUTPUT ... STACKODSOUTPUT capture (that exact upstream pattern reproduces a Jenner bug, filed separately in this campaign's regression testing: BY-group ODS OUTPUT captures collapse to one row and drop the BY variable, and dataset-option rename= on the ODS OUTPUT target is not applied)."
+}

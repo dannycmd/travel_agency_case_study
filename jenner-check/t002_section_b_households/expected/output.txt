@@ -1,0 +1,52 @@
+                                                  Primary householders
+
+
+customer_id  forename   family_name  title  gender               greeting  unique_id  Primary Householder
+-----------  --------  ------------  -----  ------  ---------------------  ---------  -------------------
+    2647243  Rey       Killingworth                 Dear R Killingworth            1                    1
+    1018459  Brennan   Kingsnorth    Mr     M       Dear Mr B Kingsnorth           2                    1
+    1996686  Camren    Pinch                        Dear C Pinch                   3                    1
+    2889578  Justus    Sweet         Sir    M       Dear Sir J Sweet               4                    1
+    2171834  Maeve     Belsey        Mrs    F       Dear Mrs M Belsey              5                    1
+    2385317  Cheyenne  Cavell        MRS.   F       Dear Mrs C Cavell              6                    1
+     610293  Taliyah   Doidge        Mrs.   F       Dear Mrs T Doidge              7                    1
+     674390            Horton        Mrs    F       Dear Mrs Horton                8                    1
+     103383  Layton    Chuter        Mr     M       Dear Mr L Chuter               9                    1
+     831153  Ann       Jerram        Miss   F       Dear Miss A Jerram            10                    1
+     564845  Carmen    Carruthers    Mrs    F       Dear Mrs C Carruthers         11                    1
+     809431  Madilyn   Mclean        Mrs.   F       Dear Mrs M Mclean             12                    1
+    1193977  Nevaeh    Middleton     Mrs    F       Dear Mrs N Middleton          13                    1
+    1645674  Mireya    Middleton     Mrs    F       Dear Mrs M Middleton          13                    0
+     667496  Kylan     Pavey         Sir    M       Dear Sir K Pavey              14                    1
+    1347694  Iliana    Barlow        Mrs.   F       Dear Mrs I Barlow             15                    1
+    1492636  Marquise  Jordan        Mr     M       Dear Mr M Jordan              16                    1
+    1013633  Cecilia   Fairhead      Dr     F       Dear Dr C Fairhead            17                    1
+
+
+Greeting shows how missing title/gender were inferred; primary_householder flags the eldest-female-first hierarchy winner per household
+                                                   Customer interests
+
+
+customer_id  interests  Mountaineering  Water Sports  Sightseeing  Cycling  Climbing  Dance  Hiking  Skiing  Snowboarding  White Water Rafting  Scuba Diving  Yoga  Mountain Biking  Trail Walking
+-----------  ---------  --------------  ------------  -----------  -------  --------  -----  ------  ------  ------------  -------------------  ------------  ----  ---------------  -------------
+    2647243                          0             0            0        0         0      0       0       0             0                    0             0     0                0              0
+    1018459  X                       0             0            1        0         0      0       0       0             0                    0             0     0                0              0
+    1996686  Z B                     0             1            0        0         0      0       0       0             0                    0             0     0                0              1
+    2889578  T J                     0             0            0        0         0      0       0       1             0                    0             0     0                1              0
+    2171834  M                       0             0            0        0         0      0       0       0             1                    0             0     0                0              0
+    2385317                          0             0            0        0         0      0       0       0             0                    0             0     0                0              0
+     610293                          0             0            0        0         0      0       0       0             0                    0             0     0                0              0
+     674390  B                       0             1            0        0         0      0       0       0             0                    0             0     0                0              0
+     103383  S                       0             0            0        0         0      0       0       0             0                    0             0     1                0              0
+     831153  K                       1             0            0        0         0      0       0       0             0                    0             0     0                0              0
+     564845  N                       0             0            0        0         0      0       0       0             0                    1             0     0                0              0
+     809431  D U                     0             0            0        1         0      0       0       0             0                    0             0     0                1              0
+    1193977  D C M                   0             0            1        1         0      0       0       0             1                    0             0     0                0              0
+    1645674                          0             0            0        0         0      0       0       0             0                    0             0     0                0              0
+     667496  R                       0             0            0        0         0      0       0       0             0                    0             1     0                0              0
+    1347694  N                       0             0            0        0         0      0       0       0             0                    1             0     0                0              0
+    1492636  E                       0             0            0        0         1      0       0       0             0                    0             0     0                0              0
+    1013633  S                       0             0            0        0         0      0       0       0             0                    0             0     1                0              0
+
+
+Greeting shows how missing title/gender were inferred; primary_householder flags the eldest-female-first hierarchy winner per household
